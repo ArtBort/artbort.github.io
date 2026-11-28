@@ -4,6 +4,18 @@
   },
   "works": [
     {
+      "folder": "work-23",
+      "title": "Not with mu brush.",
+      "year": "2026",
+      "materials": "",
+      "size": "cd",
+      "description": "This collage is called Not with mu brush.\nIt is part of a series of collages called, \nDo you hear this? \nit consists of twelve parts displayed in a cd boxes.",
+      "original": true,
+      "print": true,
+      "originalPrice": "150",
+      "printPrice": "20"
+    },
+    {
       "folder": "work-22",
       "title": "Doorways.",
       "year": "2026",
